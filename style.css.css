@@ -1,0 +1,44 @@
+h1{
+    color: #190be0;
+    font-size: 36px;
+    text-align: center;
+}
+ h2{
+color: #0011ff;
+ }
+ p{
+font-size: 18px;
+line-height: 1.6;
+ }
+ button{
+background-color: #1d4ecd;
+color: white;
+padding: 12px 20px;
+border: none;
+border-radius: 8px;
+ }
+ button:hover{
+background-color: #1428a0;
+color: white;
+ }
+ input:focus{
+border-color: #1d4ed8;
+outline: none;
+box-shadow: 0 0px rgba(29, 78, 216, 0.3);
+ }
+.highlight{
+color: #1d4ed8;
+font-weight: bold;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+    line-height: 1.8; /* بيوسع المسافة بين السطور فبيخلي القراءة أريح كتير */
+}
+body{
+
+background-color:#fbf9f5;
+}
+
+
+ 
